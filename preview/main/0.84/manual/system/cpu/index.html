@@ -5178,13 +5178,13 @@ games. You’ll only need to touch <code>cputype</code> for a handful of special
   Antara</a>).</p>
 </li>
 <li>
-<p><strong>Demoscene productions</strong> occasionally need <code>pentium_mmx</code> for their MMX
+<p><strong>Demoscene productions</strong> occasionally need <code>pentium-mmx</code> for their MMX
   instruction support (e.g., <a href="https://www.pouet.net/prod.php?which=5">heaven seven by
   Exceed</a>). Very few actual games use
   MMX.</p>
 </li>
 <li>
-<p><strong>Self-modifying code or anti-debugging tricks</strong> need <code>386_prefetch</code> and
+<p><strong>Self-modifying code or anti-debugging tricks</strong> need <code>386-prefetch</code> and
   also <code>core = normal</code>. Known games needing this include
   <a href="https://www.mobygames.com/game/60474/contra/">Contra</a>, <a href="https://www.mobygames.com/game/155/fifa-international-soccer/">FIFA
   International
@@ -5289,22 +5289,22 @@ run correctly on <code>auto</code>.</p>
 <div class="compact" markdown="">
 <ul>
 <li><code>auto</code> <em class="default">default</em> – The fastest and most compatible
-  setting. Technically, this is <code>386_fast</code> plus 486 CPUID, 486 CR
+  setting. Technically, this is <code>386-fast</code> plus 486 CPUID, 486 CR
   register behaviour, and extra 486 instructions.</li>
 <li><code>386</code> – 386 CPUID and 386-specific page access level calculation.</li>
-<li><code>386_fast</code> – Same as <code>386</code> but with loose page privilege checks which
+<li><code>386-fast</code> – Same as <code>386</code> but with loose page privilege checks which
   is much faster.</li>
-<li><code>386_prefetch</code> – Same as <code>386_fast</code> plus accurate CPU prefetch queue
+<li><code>386-prefetch</code> – Same as <code>386-fast</code> plus accurate CPU prefetch queue
   emulation. Requires <code>core = normal</code>. This setting is necessary for
   programs that self-modify their code or employ anti-debugging tricks.
-  Games that require <code>386_prefetch</code> include Contra, FIFA International
+  Games that require <code>386-prefetch</code> include Contra, FIFA International
   Soccer (1994), Terminator 1, and X-Men: Madness in The Murderworld.</li>
 <li><code>486</code> – 486 CPUID, 486+ specific page access level calculation, 486 CR
   register behaviour, and extra 486 instructions.</li>
 <li><code>pentium</code> – Same as <code>486</code> but with Pentium CPUID, Pentium CR register
   behaviour, and RDTSC instruction support. Recommended for Windows 3.1
   games (e.g., Betrayal in Antara).</li>
-<li><code>pentium_mmx</code> – Same as <code>pentium</code> plus MMX instruction set support.
+<li><code>pentium-mmx</code> – Same as <code>pentium</code> plus MMX instruction set support.
   Very few games use MMX instructions; it’s mostly only useful for
   demoscene productions.</li>
 </ul>
